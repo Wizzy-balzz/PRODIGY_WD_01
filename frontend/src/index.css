@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0a0c;
+    color: #f5f1e8;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #0a0a0c;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 50% -12%, rgba(212, 175, 106, 0.085), transparent 62%),
+      radial-gradient(ellipse 50% 40% at 88% 35%, rgba(212, 175, 106, 0.04), transparent 60%),
+      radial-gradient(ellipse 55% 45% at 10% 80%, rgba(166, 131, 68, 0.035), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, Cambria, serif;
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: rgba(212, 175, 106, 0.28);
+    color: #f5f1e8;
+  }
+}
+
+@layer components {
+  .luxury-card {
+    @apply rounded-2xl border border-ivory/[0.09] bg-charcoal/85 backdrop-blur-md shadow-luxury;
+  }
+
+  .luxury-card-subtle {
+    @apply rounded-xl border border-ivory/[0.07] bg-charcoal-soft/80 backdrop-blur-sm;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-b from-champagne-light via-champagne to-champagne-deep px-6 py-3 text-sm font-medium tracking-wide text-obsidian transition-all duration-200 hover:brightness-110 hover:shadow-goldGlow focus:outline-none focus:ring-2 focus:ring-champagne/50 focus:ring-offset-2 focus:ring-offset-obsidian disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-champagne/35 bg-champagne/[0.04] px-6 py-3 text-sm font-medium tracking-wide text-champagne-light transition-all duration-200 hover:border-champagne/70 hover:bg-champagne/[0.11] focus:outline-none focus:ring-2 focus:ring-champagne/40 focus:ring-offset-2 focus:ring-offset-obsidian disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-ghost-ivory {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-ivory/[0.12] bg-ivory/[0.02] px-5 py-2.5 text-sm font-medium text-ivory-soft transition-all duration-200 hover:border-ivory/30 hover:bg-ivory/[0.06] hover:text-ivory focus:outline-none focus:ring-2 focus:ring-ivory/25 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .luxury-input {
+    @apply w-full rounded-lg border border-ivory/[0.12] bg-obsidian/70 px-4 py-3 text-sm text-ivory placeholder:text-stone-subtle/80 transition-all duration-200 focus:border-champagne/70 focus:bg-obsidian focus:outline-none focus:ring-2 focus:ring-champagne/20 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .eyebrow-label {
+    @apply inline-flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.22em] text-champagne;
+  }
+
+  .divider-gold {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-champagne/30 to-transparent;
+  }
+}
+
+/* Refined dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 106, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 106, 0.4);
+}
